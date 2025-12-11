@@ -1,0 +1,16 @@
+ 1020   /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63006 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1021   cd /Users/bushnguyen/Desktop/week10hw/Multiform ; /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63144 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1022   cd /Users/bushnguyen/Desktop/week10hw/Multiform ; /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63150 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1023   cd /Users/bushnguyen/Desktop/week10hw/Multiform ; /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63167 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1024   cd /Users/bushnguyen/Desktop/week10hw/Multiform ; /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63973 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1025   /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63717 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1026   cd /Users/bushnguyen/Desktop/week10hw/Multiform ; /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:63988 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1027   /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:62958 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1028   /usr/bin/env /Library/Java/JavaVirtualMachines/jdk-25.jdk/Contents/Home/bin/java -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:64462 @/var/folders/sn/bhty_p090_xc3nj9zf0kzvq40000gn/T/cp_336cax1m93kb9v3qxra5xajwd.argfile App 
+ 1029  cd ~/Desktop\nmkdir cs149\ncd cs149\ngit init
+ 1030  git remote add origin https://github.com/bush-nguyen/cs149.git
+ 1031  mkdir WS_bonus\ncd WS_bonus
+ 1032  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1033  wget -O out.pdf https://tinyurl.com/yy94jltt\nls -latr
+ 1034  curl -L -o out.pdf https://tinyurl.com/yy94jltt
+ 1035  ls -latr
